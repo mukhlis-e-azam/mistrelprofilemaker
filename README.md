@@ -36,9 +36,14 @@ Export a JSON backup regularly. Clearing browser site data will remove locally s
 - `styles.css` — responsive light/dark themes and component styling.
 - `app.js` — state, storage, CRUD, categories, age calculation, image handling, import/export, and interactions.
 - `README.md` — project documentation.
+- `scripts/smoke-test.js` — dependency-free helper, reference, and initialization checks.
+- `.github/workflows/ci.yml` — GitHub Actions workflow for pull requests and pushes to `main`.
 
-## Syntax check
+## Local and CI checks
 
 ```bash
 node --check app.js
+node scripts/smoke-test.js
 ```
+
+GitHub Actions runs both commands on pull requests and pushes to `main`.
